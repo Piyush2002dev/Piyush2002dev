@@ -14,7 +14,7 @@
 - 💬 Ask me about **Java**, **Javascript**, or anything related to Web Development  
 - 📫 Reach me at: **piyushkumardas2002@gmail.com**  
 - 🛠️ Building an AI-powered chatbot project with **ClickHouse**, **Langchain**, **Gemini**, **Streamlit**, and **Groq**  
-- 📄 [Check out my Resume](https://drive.google.com/file/d/1eIJg_Ezk2at5wEOwjwCkQouPNzoAvgvv/view?usp=sharing)
+- 📄 [Check out my Resume](https://drive.google.com/file/d/1tbTStP5u0KchIA1SdBMcYpkg3MwRej2g/view?usp=sharing)
 
 ---
 
