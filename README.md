@@ -55,7 +55,7 @@
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="Oracle SQL" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="MongoDB" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" alt="Microsoft SQL Server" width="40" height="40"/>
-  <span style="display: inline-block; padding: 8px 12px; margin-left: 10px; background-color: #f0f0f0; border-radius: 8px; font-weight: bold;">ClickHouse</span>
+  <img src="https://cdn.simpleicons.org/clickhouse/FFCC01" alt="ClickHouse" width="40" height="40"/>
 </p>
 
 <!-- Frameworks & Libraries -->
